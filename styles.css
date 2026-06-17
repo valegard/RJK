@@ -1,56 +1,86 @@
 body {
   margin: 0;
   font-family: system-ui, sans-serif;
-  background: #f4f1ea;
-  color: #1e1e1e;
+  background: #f2efe7;
+  color: #1b1b1b;
 }
 
+/* HERO */
 .hero {
   text-align: center;
-  padding: 30px;
-  background: #e7efe9;
+  padding: 50px 20px 30px;
+  background: linear-gradient(180deg, #e7efe9, #f2efe7);
 }
 
 .brand img {
-  width: 110px;
-  height: auto;
+  width: 120px;
+  margin-bottom: 10px;
 }
 
+/* RADIO TITLE */
 h1 {
   margin: 10px 0 20px;
-  letter-spacing: 2px;
+  font-size: 28px;
+  letter-spacing: 3px;
+}
+
+/* PLAYER */
+.player {
+  display: inline-block;
+  padding: 18px 22px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.6);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
 }
 
 .player button {
-  padding: 12px 20px;
-  font-size: 16px;
+  padding: 12px 22px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
   cursor: pointer;
+  background: #2a7f62;
+  color: white;
+  font-weight: 600;
 }
 
 .status {
   margin-top: 8px;
   font-size: 12px;
-  opacity: 0.7;
+  opacity: 0.8;
 }
 
+/* MAIN */
 main {
-  padding: 20px;
+  padding: 25px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
+/* PANELS */
 .card {
   background: white;
-  padding: 16px;
-  margin: 10px 0;
-  border-radius: 10px;
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 14px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+  border-left: 4px solid #2a7f62;
 }
 
+.card h2, .card h3 {
+  margin-top: 0;
+}
+
+/* GRID */
 .grid {
   display: grid;
-  gap: 10px;
+  gap: 12px;
 }
 
+/* FOOTER */
 footer {
   text-align: center;
-  padding: 20px;
+  padding: 30px;
   opacity: 0.6;
 }
