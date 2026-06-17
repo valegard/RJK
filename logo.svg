@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+
+  <style>
+    .ring {
+      fill: none;
+      stroke: #2f3d34;
+      stroke-width: 2;
+      opacity: 0.9;
+      animation: pulse 3s ease-in-out infinite;
+    }
+
+    .tower line {
+      stroke: #2f3d34;
+      stroke-width: 1.2;
+      opacity: 0.25;
+    }
+
+    .wave {
+      fill: none;
+      stroke: #2f3d34;
+      stroke-width: 2.5;
+      stroke-linecap: round;
+      animation: wave 3s ease-in-out infinite;
+    }
+
+    .kj {
+      font-family: system-ui, sans-serif;
+      font-size: 22px;
+      fill: #2f3d34;
+      opacity: 0.55;
+    }
+
+    .live .ring {
+      stroke: #2a7f62;
+      animation: livePulse 1.2s infinite;
+    }
+
+    .live .wave,
+    .live .tower line,
+    .live .kj {
+      stroke: #2a7f62;
+      fill: #2a7f62;
+    }
+
+    @keyframes pulse {
+      0%,100% { opacity: 0.8; }
+      50% { opacity: 1; }
+    }
+
+    @keyframes livePulse {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.03); }
+    }
+
+    @keyframes wave {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-2px); }
+    }
+  </style>
+
+  <g class="logo">
+
+    <circle class="ring" cx="60" cy="60" r="54"></circle>
+
+    <g class="tower">
+      <line x1="40" y1="25" x2="40" y2="95"></line>
+      <line x1="48" y1="20" x2="48" y2="100"></line>
+      <line x1="56" y1="18" x2="56" y2="102"></line>
+      <line x1="64" y1="18" x2="64" y2="102"></line>
+      <line x1="72" y1="20" x2="72" y2="100"></line>
+      <line x1="80" y1="25" x2="80" y2="95"></line>
+    </g>
+
+    <path class="wave" d="M20 70 Q35 40 50 70 Q65 100 80 60 Q92 35 100 65"></path>
+
+    <text class="kj" x="60" y="68" text-anchor="middle">KJ</text>
+
+  </g>
+
+</svg>

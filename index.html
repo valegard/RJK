@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Konstanty Radio</title>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <header class="hero">
+
+    <div class="brand" id="logo">
+      <img src="logo.svg" alt="Konstanty Radio" />
+    </div>
+
+    <h1>Konstanty Radio</h1>
+
+    <div class="player">
+      <button id="playBtn">▶ SŁUCHAJ NA ŻYWO</button>
+      <div class="status" id="status">OFFLINE</div>
+
+      <audio id="stream" preload="none"></audio>
+    </div>
+
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>Teraz gramy</h2>
+      <div id="nowPlaying">Ładowanie...</div>
+    </section>
+
+    <section class="grid">
+
+      <div class="card">
+        <h3>Wiadomości lokalne</h3>
+        <div id="news">API-ready</div>
+      </div>
+
+      <div class="card">
+        <h3>Pogoda i powietrze</h3>
+        <div id="env">API-ready</div>
+      </div>
+
+      <div class="card">
+        <h3>Artyści lokalni</h3>
+        <div id="artists">API-ready</div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    Konstanty Radio · lokalne radio strumieniowe
+  </footer>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
